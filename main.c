@@ -1,0 +1,2 @@
+#include "vehicle_rental.h"
+int main(void){int c;char email[EMAIL_LEN];initializeCsvFiles();seedVehicles();for(;;){puts("\n=====================================\n VEHICLE RENTAL MANAGEMENT SYSTEM\n=====================================\n1 Customer Registration\n2 Customer Login\n3 Admin Login\n4 Browse Vehicles\n0 Exit");c=readInt("Select: ",0,4);if(c==0){puts("Thank you.");break;}if(c==1)registerUser();if(c==2){if(customerLogin(email))customerMenu(email);}if(c==3)adminLogin();if(c==4)browseVehicles();}return 0;}
